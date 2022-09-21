@@ -11,6 +11,9 @@ By XML, By code, By Annotation.
 @PreDestroy -> This needs to be call before destory) , for the container destruction.
 To  invoke the destroy() method we have to call the close() method of ConfigurableApplicationContext. --> This will internally invoke the init() and then destroy. 
 
+Link : https://www.geeksforgeeks.org/bean-life-cycle-in-java-spring/
+
+
 
 
 
