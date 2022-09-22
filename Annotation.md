@@ -50,6 +50,8 @@ By using this , we can invoke the object of one class into another class. When w
 ****@Component****
 
 It is a class level. If we use this , we donnot need to write @Bean above any method. It will take it as its component and will create the object of the class.  
+One way of autowiring is : @Bean + @Autowire
+other way is @Component + @autowire
 
 https://www.youtube.com/watch?v=QT0LpYCpIFk
 
