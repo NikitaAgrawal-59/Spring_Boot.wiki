@@ -49,9 +49,12 @@ By using this , we can invoke the object of one class into another class. When w
 
 ****@Component****
 
-It is a class level. If we use this , we donnot need to write @Bean above any method. It will take it as its component and will create the object of the class.  
+It is a class level. If we use this , we don't need to write @Bean above any method. It will take it as its component and will create the object of the class.  
 One way of autowiring is : @Bean + @Autowire
 other way is @Component + @autowire
+
+**@ComponentScan**
+It is used to intract with the class present in different package. @Component works only with same package where as @Component scan works for diff package interaction. This will create bean for the class present in different package. 
 
 https://www.youtube.com/watch?v=QT0LpYCpIFk
 
