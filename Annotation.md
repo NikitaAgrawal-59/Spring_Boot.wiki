@@ -47,6 +47,10 @@ Automatically wire/connect the bean who needs it.
 It will inject the dependency.
 By using this , we can invoke the object of one class into another class. When we mentioned autowire , its tell the base class , hey you need to connect with the object of another class and use it.  
 
+****@Component****
+
+It is a class level. If we use this , we donnot need to write @Bean above any method. It will take it as its component and will create the object of the class.  
+
 https://www.youtube.com/watch?v=QT0LpYCpIFk
 
 
