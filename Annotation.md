@@ -1,5 +1,5 @@
 It allows avoiding heavy configuration of XML which is present in spring.
-In Spring most of the configuration were through XMl , which was tedious. But in Sprint Freamework we have annotation , which   helps to reduce the use of XML
+In Spring most of the configuration were through XMl , which was tedious. But in Spring boot Freamework we have annotation , which   helps to reduce the use of XML
 
 Annotation are form of metadata , which provides data  to a program
 annotations are used to provide supplemental information about a program
