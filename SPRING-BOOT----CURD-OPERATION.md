@@ -20,5 +20,10 @@ public interface StudentRepository extends CrudRepository<Student, Integer>
 
 **Spring Boot JpaRepository**
 
+JpaRepository provides JPA related methods such as flushing, persistence context, and deletes a record in a batch
+paRepository extends both CrudRepository and PagingAndSortingRepository.
+
+Repository - -> CrudRepository --> agingAndSortingRepository --> JpaRepository
+
 
 
